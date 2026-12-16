@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Your Cart | SweetBite Bakery</title>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+<header class="navbar">
+    <div class="container nav-container">
+        <a class="logo" href="index.html">
+            <i class="bi bi-cake2"></i><span>SweetBite<small>Freshly Baked Happiness</small></span></a>
+            <button class="menu-btn" id="menuBtn"><i class="bi bi-list"></i></button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+                <a class="cart-link active" href="cart.html">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a class="nav-order" href="projects.html">Continue Shopping</a>
+            </nav>
+        </div>
+    </div>
+</header>
+<section class="page-hero">
+    <p class="eyebrow">YOUR SWEET SELECTION</p>
+    <h1>Your <em>Cart</em></h1>
+    <p>Freshly baked happiness is just a step away.</p>
+</section>
+    <section class="section">
+        <div class="container">
+            <div id="cartContent" class="cart-layout">
+                <div>
+                    <div class="section-head">
+                        <h2>Your Items</h2>
+                        <span id="itemCount">0 items</span>
+                    </div>
+                    <div id="cartItems"></div>
+                </div>
+                <aside class="cart-summary">
+                    <h2>Order Summary</h2>
+                    <p><span>Subtotal</span><b id="cartSubtotal">₹0</b></p>
+                    <p><span>Delivery</span><b id="cartDelivery">₹0</b></p>
+                    <p class="total"><span>Total</span><b id="cartTotal">₹0</b></p>
+                    <button class="btn gold checkout-btn" onclick="checkout()">Proceed to Checkout →</button>
+                    <a class="text-link" href="projects.html">← Continue Shopping</a>
+                </aside>
+            </div>
+            <div id="emptyCart" class="empty-cart">
+                <i class="bi bi-bag"></i>
+                <h2>Your cart is empty</h2>
+                <p>Add a sweet treat to get started.</p>
+                <a class="btn gold" href="projects.html">Explore Our Menu →</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-bottom">© <span class="year"></span> SweetBite Bakery.</div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body></html>

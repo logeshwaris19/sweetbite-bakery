@@ -1,0 +1,35 @@
+{
+    "name": "SweetBite Bakery",
+    "short_name": "SweetBite",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#211510",
+    "theme_color": "#211510",
+    "description": "Freshly baked cakes, pastries and treats from SweetBite Bakery.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

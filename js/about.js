@@ -1,0 +1,1 @@
+/* Reserved for optional About-page slider interactions. The current About page is static and needs no slider script. */
