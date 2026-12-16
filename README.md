@@ -1,25 +1,68 @@
-# SweetBite Bakery
+# 🍰 SweetBite Bakery Website
 
-SweetBite is a responsive Flutter Web bakery storefront with Home, About, Menu,
-Gallery, Contact and Cart screens. Dark/light theme selection and cart contents
-persist in browser storage. Product and gallery images are loaded from Unsplash.
+A modern and elegant bakery website designed to provide a delightful online browsing experience. This project features a warm chocolate-brown and cream color theme with a clean and user-friendly interface.
 
-## Run locally
+## 🌐 Live Demo
 
-```powershell
-flutter pub get
-flutter run -d chrome
+[Visit SweetBite Bakery](https://loquacious-sawine-2e010c.netlify.app/)
+
+## ✨ Features
+
+- 🏠 Home Page
+- 👩‍🍳 About Page
+- 🎂 Menu Page
+- 🖼️ Gallery Page
+- 📞 Contact Page
+- 🛒 Shopping Cart
+- 🎨 Elegant and user-friendly design
+- 📱 Responsive layout
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📂 Project Structure
+
+```text
+sweetbite-bakery/
+│
+├── index.html
+├── about.html
+├── menu.html
+├── gallery.html
+├── contact.html
+├── cart.html
+├── css/
+├── js/
+└── images/
 ```
 
-## Build and deploy
+*Note: Folder and file names may vary based on the project structure.*
 
-```powershell
-flutter build web
-```
+## 🎨 Design
 
-Deploy the contents of `build/web` to a static host such as Netlify. The app uses
-Flutter's hash-based routes, so direct navigation works without server-side route
-rewrites.
+The website follows a chocolate-brown and cream color palette to create a warm, elegant, and premium bakery experience.
 
-The contact form and checkout are demonstrations only; they do not send messages
-or process payments.
+## 🚀 Getting Started
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Open the project folder in VS Code.
+
+3. Open `index.html` in your browser or use Live Server.
+
+## 👩‍💻 Developed By
+
+**Logeshwari S**
+
+B.Tech Information Technology
+
+---
+
+⭐ If you like this project, feel free to star the repository!
